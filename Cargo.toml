@@ -1,0 +1,8 @@
+[workspace]
+members = ["packages/*"]
+# fix warning: virtual workspace defaulting to `resolver = "1"`
+resolver = "2"
+
+# 共享外部依赖
+[workspace.dependencies]
+rand = "0.9.2"
